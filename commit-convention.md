@@ -1,12 +1,12 @@
 ```
-[type] subject
+[type] #issue_num subject
 
 details
 ```
 
 # 예시
 ```
-[feat] 쿠폰 생성 기능 추가
+[feat] #15 쿠폰 생성 기능 추가
 
 insert coupon: 관리자 메뉴에서 쿠폰 생성 버튼 클릭 시
 ```
