@@ -23,3 +23,4 @@ insert coupon: 관리자 메뉴에서 쿠폰 생성 버튼 클릭 시
 |docs|문서 수정|
 |rename|파일명 수정|
 |remove|파일 삭제|
+|chore|설정 관련 변경|
