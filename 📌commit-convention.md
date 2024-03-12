@@ -21,6 +21,6 @@ insert coupon: 관리자 메뉴에서 쿠폰 생성 버튼 클릭 시
 |refactor|코드 스타일 수정 및 리팩토링|
 |comment|주석 추가 및 변경|
 |docs|문서 수정|
-|rename|파일명 수정|
+|rename|파일명 수정 또는 이동|
 |remove|파일 삭제|
 |chore|설정 관련 변경|
